@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2800&pause=1000&color=2DD4BF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Shanvaz+%F0%9F%91%8B;Computer+Science+Undergraduate;Open+to+Software+%26+Data+Roles;I+Build+Real+Projects%2C+Not+Just+Demos" alt="Typing SVG" /><br/><img src="https://img.shields.io/badge/OPEN%20TO%20WORK-2dd4bf?style=for-the-badge&labelColor=0d1117" /> <img src="https://img.shields.io/badge/LOCATION-ANDHRA%20PRADESH-f5b942?style=for-the-badge&labelColor=0d1117" /> <img src="https://img.shields.io/badge/DEGREE-B.TECH%20CSE-2dd4bf?style=for-the-badge&labelColor=0d1117" /></div><br/>
+<div align="center"><img src="https://readme-typing-svg.demolab.com?<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2800&pause=1000&color=2DD4BF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Shanvaz+%F0%9F%91%8B;Computer+Science+Undergraduate;Open+to+Software+%26+Data+Roles;I+Build+Real+Projects%2C+Not+Just+Demos" alt="Typing SVG" /><br/><img src="https://img.shields.io/badge/OPEN%20TO%20WORK-2dd4bf?style=for-the-badge&labelColor=0d1117" /> <img src="https://img.shields.io/badge/LOCATION-ANDHRA%20PRADESH-f5b942?style=for-the-badge&labelColor=0d1117" /> <img src="https://img.shields.io/badge/DEGREE-B.TECH%20CSE-2dd4bf?style=for-the-badge&labelColor=0d1117" /></div><br/>
 👋 About Me
 Final-year Computer Science & Engineering undergraduate, open to opportunities across Software Development, Data Analysis, and Automation Engineering. I learn best by shipping real, working things — not just following tutorials.
 
@@ -28,38 +28,32 @@ Final-year Computer Science & Engineering undergraduate, open to opportunities a
 <div align="center">
 Languages & Data
 <br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
-
-<br/><br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
 
 Visualization & Analysis
 <br/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
-<img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
-
-<br/><br/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
 
 Web & Automation
 <br/>
-<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
-
-<br/><br/>
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
 
 Tools
 <br/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 
 </div><br/>
 💼 Experience
