@@ -6,7 +6,13 @@
 
 <br/><br/>
 
-<!-- ── QUICK PROOF BAR ── --><table> <tr> <td align="center" width="25%"><h2 style="color:#2DD4BF;margin:0">4</h2><sub><b>PROJECTS SHIPPED</b></sub></td> <td align="center" width="25%"><h2 style="color:#F5B942;margin:0">1</h2><sub><b>ML APP DEPLOYED</b></sub></td> <td align="center" width="25%"><h2 style="color:#A78BFA;margin:0">2</h2><sub><b>AI AGENTS BUILT</b></sub></td> <td align="center" width="25%"><h2 style="color:#2DD4BF;margin:0">8.5</h2><sub><b>CGPA / 10</b></sub></td> </tr> </table> <br/> <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="snake animation" /></div><!-- ══════════════════ ABOUT ══════════════════ --><img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/rainbow%20line.gif" width="100%" height="3" />
+<!-- ── QUICK PROOF BAR ── --><table> <tr> <td align="center" width="25%"><h2 style="color:#2DD4BF;margin:0">4</h2><sub><b>PROJECTS SHIPPED</b></sub></td> <td align="center" width="25%"><h2 style="color:#F5B942;margin:0">1</h2><sub><b>ML APP DEPLOYED</b></sub></td> <td align="center" width="25%"><h2 style="color:#A78BFA;margin:0">2</h2><sub><b>AI AGENTS BUILT</b></sub></td> <td align="center" width="25%"><h2 style="color:#2DD4BF;margin:0">8.5</h2><sub><b>CGPA / 10</b></sub></td> </tr> </table> <br/> <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="snake animation" /></div><!-- ══════════════════ NOW ══════════════════ --><img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/rainbow%20line.gif" width="100%" height="3" />
+<img src="https://media.giphy.com/media/l0HlBO7eyXz6ZnJHu/giphy.gif" width="32" alt="now"> Currently
+
+<div align="center">
+🎯 Focus	📈 Learning	🚀 Goal
+Shipping production-grade ML & web apps	Deep learning, LLM fine-tuning, cloud deployment (AWS/GCP)	Internship → Full-time role in software, data, or AI
+</div><br/><!-- ══════════════════ ABOUT ══════════════════ --><img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/rainbow%20line.gif" width="100%" height="3" />
 <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="32" alt="about"> About Me
 
 <img align="right" width="330" src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/Developer.gif" alt="developer" />
